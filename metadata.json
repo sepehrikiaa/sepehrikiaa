@@ -1,0 +1,6 @@
+{
+  "name": "Sepehrikia VPN",
+  "description": "Mobile-first VPN & Firefox IP Protection (MASQUE) companion client modeled on PredatorVPN with Persian RTL support, split tunneling, encrypted backup, and Android APK blueprint export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
